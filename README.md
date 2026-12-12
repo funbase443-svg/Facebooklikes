@@ -20,5 +20,3 @@ Send me a private message.
 Share your own stories in the comments!
 
 Last updated: December 2026
-
-https://myuncensored.ai/
